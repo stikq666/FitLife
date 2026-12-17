@@ -13,12 +13,14 @@ while True:
     except ValueError:
         print("Ошибка ввода! Попробуйте ещё раз.")
 
-print(f"Приятно познакомиться, {user_name.title()}!")
+user_name = user_name.title()
+
+print(f"Приятно познакомиться, {user_name}!")
 
 while True:
     try:
         user_weight = float(input("Введите ваш вес в кг: "))
-        user_height = float(input("Введите ваш рост в метрах: "))
+        user_height = float(input("Введите ваш рост(например 1.90): "))
 
         if user_height > 0 and user_weight > 0:
             break
@@ -33,7 +35,7 @@ water_l = user_weight * 30 / 1000
 
 print(f"""
 Ваш личный фитнес-отчёт:
-Отчёт для пользователя: {user_name.title()}
+Отчёт для пользователя: {user_name}
 Возраст: {user_age}
 ИМТ: {bmi:.1f}
 Рекомендуемая норма воды: {water_l:.2f} л.
