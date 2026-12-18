@@ -1,5 +1,8 @@
 print("Приветствую Вас в вашем личном фитнес-трекере!")
 
+water_ml_per_kg = 30
+ml_in_liter = 1000
+
 while True:
     try:
         user_name = input("Введите ваше имя: ")
@@ -31,7 +34,7 @@ while True:
         print("Введите корректные числовые значения!")
 
 bmi = user_weight / (user_height ** 2)
-water_l = user_weight * 30 / 1000
+water_l = user_weight * water_ml_per_kg / ml_in_liter
 
 print(f"""
 Ваш личный фитнес-отчёт:
